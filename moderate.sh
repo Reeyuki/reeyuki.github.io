@@ -14,7 +14,7 @@ set -euo pipefail
 #   type to fuzzy-search, ENTER to confirm, ESC to cancel
 #
 
-GUESTBOOK_URL="https://reeyuki.netlify.app/api/guestbook"
+GUESTBOOK_URL="https://reeyuki-guestbook.reeyuki.workers.dev"
 CONFIG_DIR="${HOME}/.config/guestbook-admin"
 TOKEN_FILE="${CONFIG_DIR}/token"
 
